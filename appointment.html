@@ -1,0 +1,97 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Appointment | Ghauri Dental Clinic</title>
+  <meta name="description" content="Book a dental appointment with Ghauri Dental & Maxillofacial Surgery Clinic in Rahim Yar Khan. Quick online booking and WhatsApp support." />
+  <meta name="keywords" content="Dentist in Rahim Yar Khan, Dental appointment, Oral Surgeon Pakistan" />
+  <meta name="theme-color" content="#0d2b52" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-title">Ghauri Dental Clinic</span>
+        <span class="brand-sub">Maxillofacial Surgery</span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Open menu">☰</button>
+      <nav class="main-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a class="active" href="appointment.html">Appointment</a>
+        <a href="reviews.html">Reviews</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container two-col">
+      <section>
+        <p class="eyebrow">Appointment Booking</p>
+        <h1>Book Your Visit</h1>
+        <form id="appointmentForm" class="card form-card" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" required />
+
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="service">Service</label>
+          <select id="service" name="service" required>
+            <option value="">Select a service</option>
+            <option>Dental Implants</option>
+            <option>Root Canal Treatment</option>
+            <option>Oral & Maxillofacial Surgery</option>
+            <option>Tooth Extraction</option>
+            <option>Cosmetic Dentistry</option>
+            <option>General Dental Care</option>
+          </select>
+
+          <label for="date">Date</label>
+          <input id="date" name="date" type="date" required />
+
+          <label for="time">Time</label>
+          <input id="time" name="time" type="time" required />
+
+          <button class="btn btn-primary" type="submit">Submit Booking</button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <aside>
+        <article class="card contact-box">
+          <h2>Contact Information</h2>
+          <p><strong>Phone:</strong> <a href="tel:+923043354377">+92 304 3354377</a></p>
+          <p><strong>Email:</strong> <a href="mailto:noamanghauri@gmail.com">noamanghauri@gmail.com</a></p>
+          <p><strong>Address:</strong><br />Plot #2 Model Town, Hospital Road<br />Opposite Amna Jamal Hospital<br />Rahim Yar Khan, Pakistan</p>
+          <p class="top-gap"><a class="btn btn-whatsapp" href="https://wa.me/923043354377" target="_blank" rel="noopener">WhatsApp Chat</a></p>
+        </article>
+
+        <iframe title="Google Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Plot%20%232%20Model%20Town%20Hospital%20Road%20Rahim%20Yar%20Khan&output=embed"></iframe>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> Ghauri Dental & Maxillofacial Surgery Clinic</p>
+      <p><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></p>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" target="_blank" rel="noopener" href="https://wa.me/923043354377" aria-label="Chat on WhatsApp">WhatsApp</a>
+  <a class="sticky-call" href="tel:+923043354377" aria-label="Call clinic">Call Now</a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
